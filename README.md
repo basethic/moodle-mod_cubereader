@@ -2,14 +2,14 @@
 
 `mod_cubereader` is the activity module for the CubeReader interactive reading toolkit developed for Cube.bg. It depends on [`local_cubereader`](https://github.com/basethic/moodle-local_cubereader) build 2026101603 or later, which must be installed first.
 
-**0.5.0 alpha — private Community source review.** Declared minimum Moodle 4.5; the source import is not a verified production or Moodle Marketplace release. Test a new installation before upgrading any existing site.
+**Community source preview — based on 0.5.0 alpha (build 2026101603).** The paired plugins passed a clean Moodle 4.5.17 and 5.3.2 PHPUnit integration matrix on PHP 8.3/PostgreSQL 17. This is experimental source, not a tagged production release or an approved Marketplace listing. Install on staging only; do not overwrite an existing CubeReader installation. See [source preview evidence and limits](SOURCE-PREVIEW.md).
 
 ## Features
 
 - A native Moodle activity with teacher-provided English story text, optional cover and original narration.
 - Click/tap words and phrases for contextual IPA, Bulgarian meanings, example sentences and optional pronunciation audio supplied by the local engine.
 - Teacher review, saved words, practice and Moodle completion-on-view.
-- Moodle File API, access capabilities and backup/restore implementations; real Moodle compatibility and privacy/backup testing remain release gates.
+- Moodle File API, access capabilities and backup/restore implementations; scoped activity/privacy integration tests passed; the complete backup/restore round-trip and broader privacy review remain release gates.
 
 ## Installation and use
 
